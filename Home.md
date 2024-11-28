@@ -1,3 +1,10 @@
+
+## Documentação
+
+A documentação detalhada da aplicação pode ser acessada logo a baixo
+[Portfolio academico (3).pdf](https://github.com/user-attachments/files/17836769/Portfolio.academico.3.pdf)
+
+
 ## Objetivo
 O objetivo principal deste projeto é desenvolver um sistema de controle centralizado para o
 laboratório. Esse sistema buscará otimizar a gestão do espaço, oferecendo ferramentas que
@@ -67,7 +74,3 @@ Principais funcionalidades para o Estudante
 * E as funcionalidades existentes no cenário do  aluno.
 
 
-## Documentação
-
-A documentação detalhada da aplicação pode ser acessada logo a baixo
-[Portfolio academico (3).pdf](https://github.com/user-attachments/files/17836769/Portfolio.academico.3.pdf)
