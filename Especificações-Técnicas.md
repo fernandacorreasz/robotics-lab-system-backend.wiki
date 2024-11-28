@@ -11,8 +11,9 @@ Documentação do projeto :
 
 ## Repositórios
 
-- Frontend:
-- Backend:
+- **Frontend:** [robotics-lab-system-frontend-Two](https://github.com/fernandacorreasz/robotics-lab-system-frontend-Two)
+- **Backend:** [robotics-lab-system-backend](https://github.com/fernandacorreasz/robotics-lab-system-backend)
+
 
 
 ---
