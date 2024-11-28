@@ -134,9 +134,9 @@ https://github.com/fernandacorreasz/robotics-lab-system-backend/wiki/Modelagem-d
 
 
 
-**Deploy: **
+**Deploy**
 * Azure Cloud, 
-* Github action e 
+* Github action e Versel
 * contêineres Docker.
 
 
