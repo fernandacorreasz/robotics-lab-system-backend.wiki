@@ -1,12 +1,12 @@
 
 ## Documentação
 
-## 1. Especificações tectônicas 
+## 1. Especificações técnicas 
 https://github.com/fernandacorreasz/robotics-lab-system-backend/wiki/Especifica%C3%A7%C3%B5es-T%C3%A9cnicas
 
 
 ## 2. Documentação detalhada da aplicação pode ser acessada logo a baixo em pdf
-[Portfolio academico (3).pdf](https://github.com/user-attachments/files/17836769/Portfolio.academico.3.pdf)
+[Portfolio acadêmico (3).pdf](https://github.com/user-attachments/files/17836769/Portfolio.academico.3.pdf)
 
 
 ## 3. Como roda localmente o back-end: 
