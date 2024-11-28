@@ -3,22 +3,13 @@ O objetivo principal deste projeto é desenvolver um sistema de controle central
 laboratório. Esse sistema buscará otimizar a gestão do espaço, oferecendo ferramentas que
 auxiliem tanto os alunos quanto os laboratoristas. 
 
+
 ## Motivação
 **_Autonomia nos Estudos:_** Auxiliar os acadêmicos a aproveitar o laboratório de forma mais independente, promovendo confiança em seus estudos e experimentos.
 
 **_Redução da Dependência:_** Oferecer ferramentas para que os alunos possam realizar atividades com os itens disponíveis no laboratório, mesmo quando não há orientadores ou colegas disponíveis para auxiliá-los.
 
 **_Gestão Simplificada e Rastreamento: _**Otimizar o controle de inventário e empréstimos, facilitando o acompanhamento do status de cada item com menos esforço.
-
-## Contexto
-Durante observações e interações com acadêmicos e laboratoristas, notei algumas oportunidades de melhoria que podem favorecer ainda mais a experiência de quem utiliza o laboratório de robótica da instituição acadêmica:
-
-_**Apoio Autônomo aos Acadêmicos:**_ Muitos alunos encontram dificuldades em horários de menor fluxo, quando não há colegas ou orientadores disponíveis para oferecer suporte imediato. 
-
-**_Facilidade no Acesso a Recursos:_** A ausência de uma ferramenta para consultar itens disponíveis e suas especificações pode dificultar o planejamento das atividades dos alunos.
-
-**_Gestão de Inventário e Empréstimos:_** Para os laborataristas, o rastreamento manual de itens dentro do laboratório  representa um grande esforço e pode levar a falhas de controle ou perda de tempo.
-
 
 ## Módulos da Aplicação
 
