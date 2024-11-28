@@ -1,0 +1,43 @@
+Esta seção descreve os passos necessários para configurar e executar o back-end do sistema localmente utilizando o Docker e o docker-compose.
+
+
+**Pré-requisitos**
+Docker e Docker Compose instalados na máquina local.
+Clone do repositório atualizado com o diretório do docker-compose.yml.
+
+***
+
+**Passos para Configuração Local**
+Configurar o application.properties:
+Antes de construir a aplicação e executar o Docker, 
+você precisa editar o arquivo application.properties
+
+src\main\resources\application.properties
+
+* 1- remova esses conteúdo do arquivo:
+
+<pre><code>server.ssl.key-store=${SSL_KEY_STORE}
+
+server.ssl.key-store-password=${SSL_KEY_STORE_PASSWORD}
+
+server.ssl.key-alias=${SSL_KEY_ALIAS}</code></pre>
+
+
+* 2 - Build da Aplicação Back-end:
+
+* * Navegar para o Diretório do Docker Compose
+Certifique-se de estar no diretório onde está localizado o arquivo docker-compose.yml. Por padrão, este arquivo deve estar no diretório:
+
+<pre><code>/docker-dev</code></pre>
+
+
+* Executar o Docker Compose
+Dentro do diretório /docker-dev, execute o seguinte comando para construir e iniciar os containers:
+Inicie os containers:
+<pre><code>docker-compose up --build</code></pre>
+
+Verificar os containers em execução
+<pre><code>docker ps</code></pre>
+
+Documentação Swagger se estiver rodando:
+<pre><code>http://localhost:8080/swagger-ui.html</code></pre>
