@@ -4,6 +4,17 @@ laboratório. Esse sistema buscará otimizar a gestão do espaço, oferecendo fe
 auxiliem tanto os alunos quanto os laboratoristas. 
 
 
+## Contexto
+Durante observações e interações com acadêmicos e laboratoristas, notei algumas oportunidades de melhoria que podem favorecer ainda mais a experiência de quem utiliza o laboratório de robótica da instituição acadêmica:
+
+_**Apoio Autônomo aos Acadêmicos:**_ Muitos alunos encontram dificuldades em horários de menor fluxo, quando não há colegas ou orientadores disponíveis para oferecer suporte imediato. 
+
+**_Facilidade no Acesso a Recursos:_** A ausência de uma ferramenta para consultar itens disponíveis e suas especificações pode dificultar o planejamento das atividades dos alunos.
+
+**_Gestão de Inventário e Empréstimos:_** Para os laboratoristas, o rastreamento manual de itens dentro do laboratório  representa um grande esforço e pode levar a falhas de controle ou perda de tempo.
+
+
+
 ## Motivação
 **_Autonomia nos Estudos:_** Auxiliar os acadêmicos a aproveitar o laboratório de forma mais independente, promovendo confiança em seus estudos e experimentos.
 
