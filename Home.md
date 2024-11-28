@@ -7,10 +7,8 @@ A aplicação está dividida em três módulos principais, cada um com suas pró
 O módulo do administrador permite a gestão completa do sistema. As principais funcionalidades incluem:
 - **Dashboard:** Visão geral do sistema.
 - **Gerenciar Usuários:** Cadastro, edição e remoção de usuários.
-- **Certificados:** Emissão de certificados para estudantes.
 - **Relatórios de Desempenho:** Análise das atividades e progresso dos estudantes.
-- **Fórum-SAC:** Espaço para tirar dúvidas e fornecer suporte.
-- **Configurações de Perfil:** Ajuste de informações pessoais e de sistema.
+- **Fórum:** Espaço para tirar dúvidas e fornecer suporte.
 
 ### **2. Módulo Laboratorista**
 O módulo do laboratorista é focado no gerenciamento prático do laboratório:
@@ -27,17 +25,31 @@ O módulo do estudante fornece acesso às ferramentas necessárias para seus pro
 - **Dashboard:** Visão geral de notificações, atividades e progresso.
 - **Atividades:** Consulta e gerenciamento das atividades atribuídas.
 - **Biblioteca de Componentes:** Visualização dos componentes disponíveis no laboratório.
-- **Notificações:** Acompanhamento de mensagens enviadas pelo laboratorista ou administrador.
 - **Fórum:** Comunicação com laboratoristas e outros estudantes.
-- **Solicitar Certificado:** Envio de pedidos de certificados ao administrador.
 
 ---
-## Diagrama de Casos de Uso
+Principais funcionalidades para o Aluno
 
-Abaixo está um diagrama básico representando os principais casos de uso do sistema. Ele destaca as interações dos três perfis de usuários: Administrador, Laboratorista e Estudante.
+Consulta de tutoriais.
+
+Registro e acompanhamento de suas atividades no laboratório, podendo comentar o que está fazendo e ativar o pomodoro para ajudar a tranquilizar o estudo.
+
+Consulta de itens disponíveis para empréstimos.
+
+Participação ativa no fórum para tirar dúvidas ou discutir temas técnicos.
 
 
 ---
+Principais funcionalidades para o Laboratorista 
+
+Controle e monitoramento de empréstimos e devoluções de itens.
+
+Atualização do inventário com registro de novos itens .
+
+Consulta de relatórios sobre os itens do laboratório 
+.
+E as funcionalidades existentes no cenário do  aluno.
+
 
 ## Documentação
 
