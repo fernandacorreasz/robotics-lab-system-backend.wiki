@@ -16,6 +16,3 @@ https://github.com/fernandacorreasz/robotics-lab-system-backend/wiki/Modelagem-d
 
 ***
 
-![image](https://github.com/user-attachments/assets/29535e71-fed3-49d4-8f2c-b89fd33f322c)
-
-
