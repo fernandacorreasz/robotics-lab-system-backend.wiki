@@ -145,8 +145,8 @@ Os requisitos funcionais descrevem as funcionalidades específicas que o sistema
 Os requisitos não funcionais definem restrições e qualidades que o sistema deve cumprir para garantir sua eficácia e usabilidade.
 
 **Desempenho**
-* RNF01: O sistema deve ser capaz de suportar até 20 usuários simultâneos sem degradação perceptível no desempenho.
-* RNF02: As respostas do sistema devem ocorrer em um tempo médio inferior a 3 segundos para consultas e operações simples.
+* RNF01: O sistema deve ser capaz de suportar até 10 usuários simultâneos sem degradação perceptível no desempenho.
+
 * Segurança
 * RNF03: O sistema deve utilizar autenticação JWT para garantir a segurança no acesso aos recursos.
 * RNF05: O sistema deve utilizar HTTPS para todas as comunicações.
@@ -159,7 +159,7 @@ Os requisitos não funcionais definem restrições e qualidades que o sistema de
 
 **Confiabilidade**
 * RNF11: O sistema deve garantir uma taxa de uptime de 99,9%.
-* RNF12: O sistema deve realizar backups diários do banco de dados para minimizar a perda de dados em caso de falhas.
+
 
 ## **8.0. Arquitetura do Sistema**
 O Robotics Lab System segue uma arquitetura MVC (Model-View-Controller) combinada com o padrão DDD (Domain-Driven Design). 
