@@ -56,7 +56,7 @@ O projeto foi motivado por demandas práticas e acadêmicas observadas, buscando
 * **Gestão Simplificada e Rastreável:**  Automatizar e otimizar o controle de inventário e empréstimos, reduzindo o trabalho manual e erros operacionais.
 
 ##  4. Estrutura do Sistema 🛠️
-** 4.1 Módulo Laboratorista**
+ **4.1 Módulo Laboratorista**
 Focado na administração prática do laboratório, este módulo contempla as seguintes funcionalidades:
 * **Dashboard: ** Visão geral das demandas e recursos do laboratório.
 * **Gerenciar Atividades:** Controle detalhado das tarefas realizadas no laboratório.
