@@ -5,20 +5,15 @@
 Este é um sistema de controle desenvolvido de forma didática, com foco no gerenciamento de um laboratório de robótica. Ele visa simplificar o controle de equipamentos, atividades e fluxos administrativos, sendo também uma entrega de portfólio acadêmico para a formação em Engenharia de Software.
 
 
-
-Documentação do projeto : 
-
-
 ## Repositórios
 
 - **Frontend:** [robotics-lab-system-frontend-Two](https://github.com/fernandacorreasz/robotics-lab-system-frontend-Two)
 - **Backend:** [robotics-lab-system-backend](https://github.com/fernandacorreasz/robotics-lab-system-backend)
 
 
-
 ---
 
-Arquitetura do Sistema
+## **2. Arquitetura do Sistema**
 O sistema segue uma arquitetura em camadas:
 
 * Frontend: Desenvolvido em React com TypeScript.
@@ -44,7 +39,7 @@ O sistema segue uma arquitetura em camadas:
 
 ---
 
-## Tecnologias Utilizadas
+## 3. Tecnologias Utilizadas
 
 ### Backend
 - **Linguagem:** Java
@@ -103,8 +98,8 @@ O sistema segue uma arquitetura em camadas:
 
 ***
 
-Monitoramento
-****Ferramentas: 
+**4. Monitoramento**
+Ferramentas: 
 * Datadog 
 ![image](https://github.com/user-attachments/assets/182e5511-b577-460f-8496-d48881a8167a)
 
@@ -112,26 +107,7 @@ Monitoramento
 ![image](https://github.com/user-attachments/assets/d28427e1-5892-456b-baf0-5f17366f81c0)
 
 *Azure
-
-## Documentação
-
-## 1. Descrição do projeto no link a baixo 
-https://github.com/fernandacorreasz/robotics-lab-system-backend/wiki/Descri%C3%A7%C3%A3o-do-projeto 
-
-## 2. Documentação detalhada da aplicação pode ser acessada logo a baixo em pdf
-[Portfolio academico (3).pdf](https://github.com/user-attachments/files/17836769/Portfolio.academico.3.pdf)
-
-## 3. Como roda localmente o back-end: 
-
-https://github.com/fernandacorreasz/robotics-lab-system-backend/wiki/Configura%C3%A7%C3%A3o-e-Uso-do-Back%E2%80%90end-Localmente 
-
-## Modelagem dos dados:
-https://github.com/fernandacorreasz/robotics-lab-system-backend/wiki/Modelagem-de-Dados 
-
-***
 ![image](https://github.com/user-attachments/assets/29535e71-fed3-49d4-8f2c-b89fd33f322c)
-
-
 
 
 **Deploy**
@@ -141,6 +117,7 @@ https://github.com/fernandacorreasz/robotics-lab-system-backend/wiki/Modelagem-d
 
 
 ***
+**5. Modelagem dos Dados **
 
 Esta documentação descreve a modelagem de dados do sistema, detalhando as entidades, seus atributos e os relacionamentos entre elas. O foco principal é ilustrar como os dados são organizados e vinculados para atender às funcionalidades do sistema.
 
@@ -292,3 +269,14 @@ Descrição: Comentários em tópicos do fórum.
 Relacionamentos:
 Muitos para Um com Forum.
 Muitos para Um com Users.
+
+***
+
+## **Descrição do projeto no link a baixo **
+https://github.com/fernandacorreasz/robotics-lab-system-backend/wiki/Descri%C3%A7%C3%A3o-do-projeto 
+
+
+## **Como roda localmente o back-end: **
+
+https://github.com/fernandacorreasz/robotics-lab-system-backend/wiki/Configura%C3%A7%C3%A3o-e-Uso-do-Back%E2%80%90end-Localmente 
+
