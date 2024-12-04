@@ -5,13 +5,94 @@
 Este é um sistema de controle desenvolvido de forma didática, com foco no gerenciamento de um laboratório de robótica. Ele visa simplificar o controle de equipamentos, atividades e fluxos administrativos, sendo também uma entrega de portfólio acadêmico para a formação em Engenharia de Software.
 
 
-## Repositórios
+##  Objetivo 🎯
+O principal objetivo deste projeto é o desenvolvimento de um sistema centralizado para a gestão do laboratório de robótica. Esse sistema busca otimizar a administração do espaço, oferecendo ferramentas inovadoras para suportar tanto os alunos quanto os laboratoristas.
 
-- **Frontend:** [robotics-lab-system-frontend-Two](https://github.com/fernandacorreasz/robotics-lab-system-frontend-Two)
-- **Backend:** [robotics-lab-system-backend](https://github.com/fernandacorreasz/robotics-lab-system-backend)
+##  Contexto 🌍
+O projeto foi idealizado com base em análises de rotinas e dificuldades enfrentadas por acadêmicos e laboratoristas em um laboratório de robótica. Foram identificadas áreas de melhoria que podem transformar a experiência de todos os usuários, com destaque para:
+
+* Apoio Autônomo aos Acadêmicos
+Dificuldades enfrentadas pelos alunos, especialmente em momentos de menor fluxo, como a ausência de suporte imediato por parte de colegas ou orientadores.
+
+* Facilidade no Acesso a Recursos
+A ausência de uma ferramenta prática para consultar itens disponíveis e suas especificações compromete o planejamento eficiente de projetos e experimentos.
+
+* Gestão de Inventário e Empréstimos
+Para laboratoristas, o controle manual de recursos exige muito esforço, resultando em falhas no rastreamento ou perda de tempo durante as atividades diárias.
+
+##  Motivação 📖
+O projeto foi motivado por demandas práticas e acadêmicas observadas, buscando atender as seguintes necessidades:
+
+* **Autonomia nos Estudos:** Proporcionar aos alunos maior independência no uso do laboratório, promovendo confiança em experimentos e estudos.
+* **Redução da Dependência:** Implementar ferramentas que permitam aos estudantes avançar com seus projetos sem dependência constante de suporte externo.
+* **Gestão Simplificada e Rastreável:**  Automatizar e otimizar o controle de inventário e empréstimos, reduzindo o trabalho manual e erros operacionais.
+
+## Estrutura do Sistema 🛠️
+**Módulo Laboratorista**
+Focado na administração prática do laboratório, este módulo contempla as seguintes funcionalidades:
+* **Dashboard: ** Visão geral das demandas e recursos do laboratório.
+* **Gerenciar Atividades:** Controle detalhado das tarefas realizadas no laboratório.
+* **Gerenciar Estoque:** Registro e monitoramento de componentes e equipamentos.
+* **Gerenciar Empréstimos:** Ferramentas para administrar o empréstimo e devolução de itens.
+*** Fórum:** Canal de comunicação com estudantes e administradores.
+![image](https://github.com/user-attachments/assets/17576bf2-b124-422e-a505-9842c81f832d)
+
+## Módulo Estudante
+Voltado para o suporte educacional e técnico aos alunos, o módulo oferece:
+
+* Dashboard: Exibição de notificações e progresso das atividades.
+* **Atividades:** Gerenciamento e consulta das tarefas designadas.
+* **Biblioteca de Componentes:** Consulta detalhada dos itens disponíveis no laboratório.
+* **Fórum:** Espaço colaborativo para dúvidas e discussões técnicas.
+![image](https://github.com/user-attachments/assets/d3c7964f-cf94-4dc9-9d90-1916850f850b)
+
+## Funcionalidades por Perfil de Usuário 🧑‍💻
+**Estudantes**
+* Consulta de tutoriais e especificações de componentes.
+* Registro e acompanhamento das atividades realizadas no laboratório, com ferramentas como o método Pomodoro para auxiliar na concentração.
+* Visualização de itens disponíveis para empréstimos.
+* Participação ativa no fórum para troca de ideias e solução de problemas.
+
+**Laboratoristas**
+* Controle detalhado de empréstimos e devoluções.
+* Atualização e monitoramento do inventário de recursos.
+* Geração de relatórios sobre o uso e status dos itens.
+* Acesso às mesmas ferramentas disponíveis para os estudantes.
+
+## Casos de Uso 📋
+
+Para ilustrar de forma prática as interações possíveis dentro do Robotics Lab System, dois casos de uso foram elaborados, representando cenários básicos para os dois tipos de usuários: estudantes e laboratoristas. Esses exemplos demonstram como o sistema auxilia na resolução de problemas e na gestão das atividades do laboratório.
+
+**Caso de Uso 1**: Consulta e Empréstimo de Equipamento (Estudante)
+
+O estudante deseja consultar a disponibilidade de um componente específico para realizar um experimento e, caso esteja disponível, realizar o empréstimo.
+
+**Fluxo Principal**
+* O estudante acessa o sistema através do módulo estudantil.
+* Na Biblioteca de Componentes, realiza a busca pelo item desejado.
+* O sistema exibe a lista de componentes com informações detalhadas, incluindo disponibilidade e especificações técnicas.
+* O estudante seleciona o item e solicita o empréstimo.
+* O sistema registra o pedido e emite uma notificação para o estudante com os detalhes do empréstimo.
+
+**Resultados Esperados**
+* Consulta da disponibilidade de itens.
+* Registro automático do empréstimo no sistema.
+
+## Caso de Uso 2: Gerenciamento de Estoque (Laboratorista)
+O laboratorista identifica a necessidade de adicionar um novo componente ao estoque do laboratório.
 
 
----
+## Fluxo Principal
+* O laboratorista acessa o sistema através do módulo laboratorista.
+* No menu Gerenciar Estoque, seleciona a opção "Adicionar Item".
+* Preenche as informações sobre o novo componente, como nome, categoria, quantidade, e especificações técnicas.
+* O sistema valida as informações e registra o novo item no inventário.
+* O sistema atualiza a Biblioteca de Componentes, tornando o item visível para consulta pelos estudantes.
+
+## Resultados Esperados
+* Atualização  do estoque do laboratório.
+* Garantia de que o item estará disponível para consulta e empréstimos futuros.
+
 
 ## **2. Arquitetura do Sistema**
 O sistema segue uma arquitetura em camadas:
