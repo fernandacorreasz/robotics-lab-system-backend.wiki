@@ -60,49 +60,56 @@ Voltado para o suporte educacional e técnico aos alunos, o módulo oferece:
 * Acesso às mesmas ferramentas disponíveis para os estudantes.
 
 ## Casos de Uso 📋
+Os casos de uso a seguir ilustram as interações dos principais atores (estudantes e laboratoristas) com o sistema Robotics Lab System. Esses diagramas ajudam a compreender como o sistema atende às necessidades identificadas no contexto e na motivação.
 
-Para ilustrar de forma prática as interações possíveis dentro do Robotics Lab System, dois casos de uso foram elaborados, representando cenários básicos para os dois tipos de usuários: estudantes e laboratoristas. Esses exemplos demonstram como o sistema auxilia na resolução de problemas e na gestão das atividades do laboratório.
+### Caso de Uso: Laboratorista
+O laboratorista é responsável por gerenciar os recursos do laboratório, supervisionar atividades e oferecer suporte aos estudantes. 
+Ele utiliza o sistema para a gestão de inventário, acompanhar empréstimos e interagir com alunos por meio do fórum.
 
-**Caso de Uso 1**: Consulta e Empréstimo de Equipamento (Estudante)
+**Principais Funcionalidades:**
+* **Gerenciar Estoque:** Cadastrar, atualizar e monitorar o inventário de componentes.
+* **Controlar Empréstimos:** Registrar, aprovar e acompanhar os empréstimos e devoluções.
+* **Relatórios:** Gerar relatórios sobre o uso do laboratório e status de equipamentos.
+* **Interação no Fórum:** Responder a dúvidas e interagir com os estudantes.
+* **Gerenciar Usuários:** Adicionar novos usuários e ajustar permissões.
 
-O estudante deseja consultar a disponibilidade de um componente específico para realizar um experimento e, caso esteja disponível, realizar o empréstimo.
-
-**Fluxo Principal**
-* O estudante acessa o sistema através do módulo estudantil.
-* Na Biblioteca de Componentes, realiza a busca pelo item desejado.
-* O sistema exibe a lista de componentes com informações detalhadas, incluindo disponibilidade e especificações técnicas.
-* O estudante seleciona o item e solicita o empréstimo.
-* O sistema registra o pedido e emite uma notificação para o estudante com os detalhes do empréstimo.
-
-**Resultados Esperados**
-* Consulta da disponibilidade de itens.
-* Registro automático do empréstimo no sistema.
-
-## Caso de Uso 2: Gerenciamento de Estoque (Laboratorista)
-O laboratorista identifica a necessidade de adicionar um novo componente ao estoque do laboratório.
+Diagrama de Caso de Uso: Laboratorista
+![image](https://github.com/user-attachments/assets/873e1274-0350-4d84-878f-2e1d43556f66)
 
 
-## Fluxo Principal
-* O laboratorista acessa o sistema através do módulo laboratorista.
-* No menu Gerenciar Estoque, seleciona a opção "Adicionar Item".
-* Preenche as informações sobre o novo componente, como nome, categoria, quantidade, e especificações técnicas.
-* O sistema valida as informações e registra o novo item no inventário.
-* O sistema atualiza a Biblioteca de Componentes, tornando o item visível para consulta pelos estudantes.
 
-## Resultados Esperados
-* Atualização  do estoque do laboratório.
-* Garantia de que o item estará disponível para consulta e empréstimos futuros.
+Caso de Uso: Estudante
+Descrição:
+O estudante utiliza o sistema para explorar os recursos do laboratório, gerenciar suas atividades e interagir com outros usuários. Ele tem acesso a ferramentas que o ajudam a planejar e executar seus projetos com maior autonomia.
 
+Principais Funcionalidades:
+Consultar Biblioteca de Componentes: Acessar informações detalhadas sobre itens disponíveis no laboratório.
+Registrar Atividades: Gerenciar o progresso de suas tarefas e registrar o uso de recursos.
+Solicitar Empréstimos: Solicitar itens disponíveis e acompanhar o status dos pedidos.
+Acessar Tutoriais: Explorar recursos educacionais para suporte técnico e aprendizado.
+Participar do Fórum: Tirar dúvidas e colaborar com outros usuários.
+Diagrama de Caso de Uso: Estudante
 
 ## **2. Arquitetura do Sistema**
-O sistema segue uma arquitetura em camadas:
+O Robotics Lab System segue uma arquitetura MVC (Model-View-Controller) combinada com o padrão DDD (Domain-Driven Design). 
+Essa escolha facilita a separação de responsabilidades e melhora a escalabilidade e manutenção do sistema.
 
-* Frontend: Desenvolvido em React com TypeScript.
+**Componentes da Arquitetura:**
 
-* Backend: API RESTful em Spring Boot com autenticação JWT.
+**Frontend (View):**
+* Desenvolvido com React e TypeScript.
+* Comunicação com o backend por meio de APIs RESTful.
 
-* Banco de Dados: PostgreSQL gerenciado com Flyway para versionamento.
 
+**Backend (Controller e Model):**
+* Implementado em Spring Boot, com autenticação via JWT.
+* Camadas bem definidas: controladores, serviços e repositórios.
+* Gerenciamento de banco de dados com PostgreSQL e versionamento com Flyway.
+
+**Banco de Dados:**
+* Estrutura relacional
+
+-------------------
 * Deploy: Contêineres Docker orquestrados em ambiente Azure
 
 
