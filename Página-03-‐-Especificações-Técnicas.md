@@ -117,7 +117,8 @@ Ferramentas:
 
 
 ***
-**5. Modelagem dos Dados **
+
+## 5. Modelagem dos Dados 
 
 Esta documentação descreve a modelagem de dados do sistema, detalhando as entidades, seus atributos e os relacionamentos entre elas. O foco principal é ilustrar como os dados são organizados e vinculados para atender às funcionalidades do sistema.
 
@@ -272,11 +273,11 @@ Muitos para Um com Users.
 
 ***
 
-## **Descrição do projeto no link a baixo **
+## Descrição do projeto no link a baixo 
 https://github.com/fernandacorreasz/robotics-lab-system-backend/wiki/Descri%C3%A7%C3%A3o-do-projeto 
 
 
-## **Como roda localmente o back-end: **
+##Como roda localmente o back-end: 
 
 https://github.com/fernandacorreasz/robotics-lab-system-backend/wiki/Configura%C3%A7%C3%A3o-e-Uso-do-Back%E2%80%90end-Localmente 
 
