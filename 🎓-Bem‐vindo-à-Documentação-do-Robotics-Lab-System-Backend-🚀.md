@@ -72,23 +72,68 @@ Ele utiliza o sistema para a gestão de inventário, acompanhar empréstimos e i
 * **Relatórios:** Gerar relatórios sobre o uso do laboratório e status de equipamentos.
 * **Interação no Fórum:** Responder a dúvidas e interagir com os estudantes.
 * **Gerenciar Usuários:** Adicionar novos usuários e ajustar permissões.
+![image](https://github.com/user-attachments/assets/c720dd0d-b42f-488e-b4a3-e7d1bbc1f326)
 
-Diagrama de Caso de Uso: Laboratorista
-![image](https://github.com/user-attachments/assets/873e1274-0350-4d84-878f-2e1d43556f66)
+***
 
-
-
-Caso de Uso: Estudante
-Descrição:
+**Caso de Uso: Estudante**
 O estudante utiliza o sistema para explorar os recursos do laboratório, gerenciar suas atividades e interagir com outros usuários. Ele tem acesso a ferramentas que o ajudam a planejar e executar seus projetos com maior autonomia.
 
-Principais Funcionalidades:
-Consultar Biblioteca de Componentes: Acessar informações detalhadas sobre itens disponíveis no laboratório.
-Registrar Atividades: Gerenciar o progresso de suas tarefas e registrar o uso de recursos.
-Solicitar Empréstimos: Solicitar itens disponíveis e acompanhar o status dos pedidos.
-Acessar Tutoriais: Explorar recursos educacionais para suporte técnico e aprendizado.
-Participar do Fórum: Tirar dúvidas e colaborar com outros usuários.
-Diagrama de Caso de Uso: Estudante
+**Principais Funcionalidades:**
+* **Consultar Biblioteca de Componentes:** Acessar informações detalhadas sobre itens disponíveis no laboratório.
+* **Registrar Atividades:** Gerenciar o progresso de suas tarefas e registrar o uso de recursos.
+* **Solicitar Empréstimos:** Solicitar itens disponíveis e acompanhar o status dos pedidos.
+* **Acessar Tutoriais:** Explorar recursos educacionais para suporte técnico e aprendizado.
+* **Participar do Fórum:** Tirar dúvidas e colaborar com outros usuários.
+![image](https://github.com/user-attachments/assets/f4d3e501-2ac4-49d0-8610-be84a81d4493)
+
+
+## Requisitos Funcionais e Não Funcionais do Sistema Robotics Lab System
+Requisitos Funcionais (RF)
+Os requisitos funcionais descrevem as funcionalidades específicas que o sistema deve oferecer para atender às necessidades dos usuários.
+
+Para o Laboratorista
+RF01: O sistema deve permitir o cadastro, edição e exclusão de componentes no inventário.
+RF02: O sistema deve possibilitar o registro de empréstimos de componentes e sua devolução.
+RF03: O sistema deve gerar relatórios detalhados sobre o status do inventário, empréstimos realizados e devoluções pendentes.
+RF04: O sistema deve permitir a interação do laboratorista com os estudantes por meio de um fórum, incluindo respostas a tópicos.
+RF05: O sistema deve permitir a adição, remoção e atualização de usuários vinculados ao laboratório.
+RF06: O sistema deve oferecer uma visão geral no dashboard, apresentando informações como itens mais utilizados e atividades recentes.
+Para o Estudante
+RF07: O sistema deve permitir a consulta detalhada dos componentes disponíveis, incluindo especificações técnicas e tutoriais associados.
+RF08: O sistema deve permitir o registro e acompanhamento de atividades, incluindo a definição de objetivos e monitoramento do progresso.
+RF09: O sistema deve oferecer a funcionalidade de solicitação de empréstimos de componentes.
+RF10: O sistema deve disponibilizar acesso a tutoriais e recursos educacionais para suporte técnico e aprendizado.
+RF11: O sistema deve permitir a participação no fórum para discussão e resolução de dúvidas técnicas.
+Gerais
+RF12: O sistema deve autenticar usuários com base em permissões definidas (estudante, laboratorista, administrador).
+RF13: O sistema deve permitir o gerenciamento de categorias e subcategorias de componentes.
+RF14: O sistema deve enviar notificações sobre atividades pendentes, empréstimos vencidos ou novos tópicos no fórum.
+Requisitos Não Funcionais (RNF)
+Os requisitos não funcionais definem restrições e qualidades que o sistema deve cumprir para garantir sua eficácia e usabilidade.
+
+Desempenho
+RNF01: O sistema deve ser capaz de suportar até 500 usuários simultâneos sem degradação perceptível no desempenho.
+RNF02: As respostas do sistema devem ocorrer em um tempo médio inferior a 3 segundos para consultas e operações simples.
+Segurança
+RNF03: O sistema deve utilizar autenticação JWT para garantir a segurança no acesso aos recursos.
+RNF04: As senhas dos usuários devem ser armazenadas utilizando algoritmos de hash seguros.
+RNF05: O sistema deve utilizar HTTPS para todas as comunicações.
+Usabilidade
+RNF06: A interface do sistema deve ser responsiva, permitindo o uso eficiente em dispositivos móveis e desktops.
+RNF07: O sistema deve ser intuitivo, com navegação clara e funções acessíveis a usuários com diferentes níveis de habilidade técnica.
+Escalabilidade
+RNF08: O sistema deve ser projetado para permitir o aumento de usuários e itens no inventário sem a necessidade de grandes alterações arquiteturais.
+Compatibilidade
+RNF09: O sistema deve ser compatível com os navegadores mais populares, incluindo Google Chrome, Mozilla Firefox e Microsoft Edge.
+RNF10: O backend deve ser compatível com contêineres Docker para facilitar o deploy e manutenção.
+Confiabilidade
+RNF11: O sistema deve garantir uma taxa de uptime de 99,9%.
+RNF12: O sistema deve realizar backups diários do banco de dados para minimizar a perda de dados em caso de falhas.
+Manutenibilidade
+RNF13: O código do sistema deve seguir as práticas de Clean Code para facilitar a manutenção e evolução futura.
+RNF14: As funcionalidades do sistema devem ser testadas com cobertura mínima de 80% nos testes unitários e integração.
+
 
 ## **2. Arquitetura do Sistema**
 O Robotics Lab System segue uma arquitetura MVC (Model-View-Controller) combinada com o padrão DDD (Domain-Driven Design). 
